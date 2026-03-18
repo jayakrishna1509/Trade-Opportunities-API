@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+python-dotenv
+google-generativeai
+duckduckgo-search
+slowapi
+python-jose[cryptography]
+passlib
+httpx
